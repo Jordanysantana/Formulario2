@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form id="formContactoOdontodom" action="submit">
+  <h2>¡Solicite su cita!</h2>
+
+   <!-- Datos personales -->
+  <div class="form-group">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required placeholder="Juan">
+  </div>
+
+  <div class="form-group">
+    <label for="apellido">Apellido:</label>
+    <input type="text" id="apellido" name="apellido" required placeholder="Pérez">
+  </div>
+
+  <div class="form-group">
+    <label for="telefono">Teléfono:</label>
+    <input type="tel" id="telefono" name="telefono" required placeholder="809-123-4567">
+  </div>
+
+  <div class="form-group">
+    <label for="email">Correo electrónico:</label>
+    <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+  </div>
+
+  <!-- Tipo de paciente -->
+  <div class="form-group">
+    <label for="tipoPaciente">Tipo de paciente:</label>
+    <select id="tipoPaciente" name="tipo_paciente" required>
+      <option value="">Seleccionar</option>
+      <option value="privado">Privado</option>
+      <option value="asegurado">Asegurado</option>
+      <option value="turista">Turista de Salud</option>
+    </select>
+  </div>
+
+  <!-- ARS -->
+  <div class="form-group">
+    <label for="ars">Seleccionar ARS:</label>
+    <select id="ars" name="ars" required>
+      <option value="">Seleccionar ARS</option>
+      <option value="ars_primera">ARS Primera de Humano</option>
+      <option value="ars_humano">ARS Humano</option>
+      <option value="ars_reservas">ARS Reservas</option>
+    </select>
+  </div>
+
+  <!-- Centro / Sucursal -->
+  <div class="form-group">
+    <label for="centro">Seleccionar Centro Odontodom:</label>
+    <select id="centro" name="centro" required>
+      <option value="">Seleccionar Centro</option>
+      <option value="paraiso">Odontodom Paraiso</option>
+      <option value="ozama">Odontodom Ozama</option>
+      <option value="herrera">Odontodom Herrera</option>
+      <option value="alcarrizos">Odontodom Alcarrizos</option>
+      <option value="villa_mella">Odontodom Villa Mella</option>
+      <option value="san_cristobal">Odontodom San Cristobal</option>
+      <option value="san_isidro">Odontodom San Isidro</option>
+    </select>
+  </div>
+
+  <!-- Motivo de cita -->
+  <div class="form-group">
+    <label for="motivo">Motivo de cita:</label>
+    <select id="motivo" name="motivo" required>
+      <option value="">Seleccionar motivo</option>
+      <option value="primera_vez">Primera vez</option>
+      <option value="seguimiento">Seguimiento a tratamiento</option>
+      <option value="control">Cita de control</option>
+      <option value="visita_seis_meses">Visita cada 6 meses</option>
+      <option value="urgencia">Urgencia</option>
+    </select>
+  </div>
+
+  <!-- Fecha -->
+  <div class="form-group">
+    <label for="fecha">Elegir Fecha:</label>
+    <input type="date" id="fecha" name="fecha" required>
+  </div>
+
+  <!-- Tanda (mañana / tarde) -->
+  <div class="form-group">
+    <label for="tanda">Elegir tanda:</label>
+    <select id="tanda" name="tanda" required>
+      <option value="">Seleccionar</option>
+      <option value="manana">Mañana</option>
+      <option value="tarde">Tarde</option>
+    </select>
+  </div>
+
+  <!-- Botón enviar -->
+  <div class="form-group">
+    <button type="submit">Enviar Solicitud</button>
+  </div>
+
+  <p class="nota">
+    La solicitud de cita que está realizando depende de la disponibilidad de la agenda del centro dental. Los datos seleccionados podrían cambiar según la disponibilidad del centro. Le notificaremos cualquier cambio necesario.
+  </p>
+</form>
+<script src="main.js" ></script>
+</body>
+</html>
